@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Author site structure
+- Keep each requested public author page as its own TanStack route leaf and share the visual shell/content from `src/components/author-site.tsx`; this preserves page-level metadata and direct navigation.
